@@ -6,7 +6,7 @@ Este repositorio contem materiais praticos sobre Engenharia de Prompt, com foco 
 
 Engenharia de Prompt e a pratica de projetar instrucoes (prompts) de forma clara, estruturada e orientada a objetivo para obter melhores resultados de IA.
 
-Neste curso, voce vai praticar temas como:
+Nestes exemplos, voce vai poder praticar temas como:
 
 - papeis (roles)
 - parametros de geracao
@@ -37,8 +37,8 @@ Cada notebook traz exemplos progressivos para voce aprender a escrever prompts m
 ### 2. Clone o projeto
 
 ```bash
-git clone <URL_DO_REPOSITORIO>
-cd EngenhariaPrompt
+git clone https://github.com/jgsorio/engenharia-prompt
+cd engenharia-prompt
 ```
 
 ### 3. Crie e ative ambiente virtual
